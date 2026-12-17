@@ -23,4 +23,9 @@ The system reduces manual paperwork and makes student information management eas
 - Student Registartion
 - Student Login
 - Student Dashboard
+
+  ## Tools and Technologies
+  -Html
+  - Css
+  - Github
   
